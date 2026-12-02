@@ -1,0 +1,63 @@
+Adding 1 win(s) in each direction for one pair at a time
+
+2 starting games, 36 comparisons
+  Scores changed: 24
+  Rankings changed: 20
+  First-place groups changed: 8
+  One outright winner replaced by another: 0
+  Start: A > B, C > B
+  Add: 1 × (A > B, B > A)
+  Before: A = C > D > B (A=3/5, B=3/10, C=3/5, D=1/2)
+  After: C > A > D > B (A=15/29, B=21/58, C=18/29, D=1/2)
+
+3 starting games, 120 comparisons
+  Scores changed: 102
+  Rankings changed: 52
+  First-place groups changed: 13
+  One outright winner replaced by another: 5
+  Start: A > B, A > B, C > B
+  Add: 1 × (A > B, B > A)
+  Before: A > C > D > B (A=7/11, B=3/11, C=13/22, D=1/2)
+  After: C > A > D > B (A=5/9, B=1/3, C=11/18, D=1/2)
+
+4 starting games, 414 comparisons
+  Scores changed: 361
+  Rankings changed: 183
+  First-place groups changed: 63
+  One outright winner replaced by another: 21
+  Start: A > B, A > B, A > B, C > A
+  Add: 1 × (B > C, C > B)
+  Before: C > A > D > B (A=33/58, B=7/29, C=20/29, D=1/2)
+  After: A > C > D > B (A=73/122, B=21/61, C=34/61, D=1/2)
+
+Adding 2 win(s) in each direction for one pair at a time
+
+2 starting games, 36 comparisons
+  Scores changed: 24
+  Rankings changed: 20
+  First-place groups changed: 8
+  One outright winner replaced by another: 0
+  Start: A > B, C > B
+  Add: 2 × (A > B, B > A)
+  Before: A = C > D > B (A=3/5, B=3/10, C=3/5, D=1/2)
+  After: C > D > A > B (A=21/43, B=33/86, C=27/43, D=1/2)
+
+3 starting games, 120 comparisons
+  Scores changed: 102
+  Rankings changed: 58
+  First-place groups changed: 17
+  One outright winner replaced by another: 8
+  Start: A > B, A > B, C > A
+  Add: 2 × (B > C, C > B)
+  Before: C > A > D > B (A=6/11, B=3/11, C=15/22, D=1/2)
+  After: A > C > D > B (A=21/37, B=15/37, C=39/74, D=1/2)
+
+4 starting games, 414 comparisons
+  Scores changed: 361
+  Rankings changed: 197
+  First-place groups changed: 66
+  One outright winner replaced by another: 32
+  Start: A > B, A > B, A > B, C > A
+  Add: 2 × (B > C, C > B)
+  Before: C > A > D > B (A=33/58, B=7/29, C=20/29, D=1/2)
+  After: A > C > D > B (A=113/186, B=35/93, C=16/31, D=1/2)
